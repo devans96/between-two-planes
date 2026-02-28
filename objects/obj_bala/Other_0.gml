@@ -2,5 +2,5 @@
 // Você pode escrever seu código neste editor
 
 
-instance_destroy(); // Limpa a memória
+instance_destroy();
 

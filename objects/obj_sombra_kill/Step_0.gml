@@ -19,7 +19,7 @@ if (subindo) {
 if (image_alpha >= 0.95) {
     if (place_meeting(x, y, obj_player)) {
         with (obj_player) {
-            room_restart(); // ou sua lógica de morte
+            room_restart(); 
 			audio_play_sound(snd_dead,1,0);
         }
     }

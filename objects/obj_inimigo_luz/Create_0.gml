@@ -3,7 +3,6 @@ esta_visivel = false;
 y_inicial = y;
 x_inicial = x;
 
-// Variáveis que estavam faltando e causando erro:
 tempo_flutuar = 0;
 frequencia = 0.09;
 amplitude = 1;

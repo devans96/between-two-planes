@@ -2,7 +2,7 @@
 // Você pode escrever seu código neste editor
 
 // Movimento da bola
-y += 1; // velocidade da bola (ajuste se quiser)
+y += 1;
 
 // Se sair da tela, destrói
 if (y > room_height + 50)
@@ -11,9 +11,6 @@ if (y > room_height + 50)
 }
 
 
-// ================================
-// COLISÃO COM PLAYER
-// ================================
 
 if (place_meeting(x, y, obj_player))
 {
@@ -21,7 +18,7 @@ if (place_meeting(x, y, obj_player))
 
     if (p != noone)
     {
-        // Só mata se for da mesma dimensão
+       
         if (dimensao == global.dimensao)
         {
             room_restart();
@@ -33,12 +30,12 @@ if (place_meeting(x, y, obj_player))
 
 if (global.dimensao == "luz")
 {
-    mask_index = -1; // Desativa colisão
-    image_alpha = 0.1; // Fica transparente
+    mask_index = -1;
+    image_alpha = 0.1; 
 }
 else
 {
-    mask_index = spr_bola_roxa; // Ativa colisão (use sua sprite aqui)
+    mask_index = spr_bola_roxa;
     image_alpha = 1.0;
 	
 }

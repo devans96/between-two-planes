@@ -3,4 +3,4 @@
 
 alpha = 0;
 fade_speed = 0.05;
-pode_trocar = false; // Só troca se isso for ativado
+pode_trocar = false;

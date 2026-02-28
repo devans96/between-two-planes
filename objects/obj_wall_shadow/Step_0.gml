@@ -1,8 +1,6 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 
-
-// Se estiver na luz, esta parede fica "fantasma"
 if (global.dimensao == "luz")
 {
    mask_index = spr_noshadow; 

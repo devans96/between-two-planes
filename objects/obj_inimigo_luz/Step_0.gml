@@ -1,6 +1,4 @@
-// ========================================
-// SEGURANÇA
-// ========================================
+
 if (!instance_exists(obj_player)) {
     hspeed = 0;
     vspeed = 0;
@@ -27,16 +25,12 @@ if (obj_player.dimensao_atual != minha_dimensao) {
 }
 else
 {
-    // ========================================
-    // DIMENSÃO CORRETA → IA NORMAL
-    // ========================================
 
     esta_visivel = true;
     image_alpha = 1;
 
     var _dist = distance_to_object(obj_player);
 
-    // 🔥 MODO INVASÃO IGNORA DISTÂNCIA
     if (modo_invasao || _dist <= raio_deteccao) {
 
         var _dir = point_direction(x, y, obj_player.x, obj_player.y);
@@ -51,7 +45,7 @@ else
     }
     else
     {
-        // Volta para origem
+
 
         var _dir_origem = point_direction(x, y, x_inicial, y_inicial);
 
@@ -65,15 +59,9 @@ else
     }
 }
 
-// ========================================
-// MOVIMENTO
-// ========================================
 x += hspeed;
 y += vspeed;
 
-// ========================================
-// FLUTUAÇÃO (SÓ QUANDO PARADO)
-// ========================================
 tempo_flutuar += frequencia;
 
 if (hspeed == 0 && vspeed == 0) {

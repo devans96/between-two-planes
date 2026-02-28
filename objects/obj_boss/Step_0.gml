@@ -8,11 +8,7 @@ if (!morrendo)
     if (x < 20 || x > room_width - 20)
     {
         direcao *= -1;
-
-        // Aumenta velocidade aos poucos
         vel += 0.2;
-
-        // Limite máximo
         vel = clamp(vel, 0, 2.5);
     }
 }
@@ -61,26 +57,26 @@ if (estado == 2 && timer == 1)
     for (var i = 0; i < 4; i++)
     {
         var raio = instance_create_layer(irandom(room_width), 0, "Instances", obj_luz_kill);
-		raio.image_xscale = 1; // largura
-		raio.image_yscale = 8; // altura
+		raio.image_xscale = 1;
+		raio.image_yscale = 8;
     }
 }
 if (morrendo)
 {
     timer++;
 
-    // Pisca a cada 6 frames
+   
     if (timer mod 6 == 0)
         image_alpha = 1 - image_alpha;
 
-    // Depois de 2 segundos morrendo
+    
     if (timer >= room_speed * 2)
     {
-        // Chama transição para o menu
+       
         with (obj_game)
         {
             iniciar_fade = true;
-            destino_fade = rm_menu; // coloque o nome da sua room de menu
+            destino_fade = rm_menu;
         }
 
         instance_destroy();

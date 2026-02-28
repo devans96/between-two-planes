@@ -1,24 +1,22 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 
-/// @description Inserir descrição aqui
-// Você pode escrever seu código neste editor
 
 if (global.dimensao == "luz")
 {
-    mask_index = spr_noshadow; // Desativa colisão
-    image_alpha = 0.3; // Fica transparente
+    mask_index = spr_noshadow; 
+    image_alpha = 0.3;
 }
 else
 {
-    mask_index = spr_block_shadow; // Ativa colisão (use sua sprite aqui)
+    mask_index = spr_block_shadow;
     image_alpha = 1.0;
 }
 
 
 x += velocidade * direcao;
 
-// Se passou da distância máxima, volta
+
 if (abs(x - x_inicial) >= distancia_max)
 {
     direcao *= -1;

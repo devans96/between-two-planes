@@ -2,15 +2,14 @@
 // Você pode escrever seu código neste editor
 
 
-// Se estiver na sombra, esta parede fica "fantasma"
 if (global.dimensao == "sombra")
 {
-    mask_index = spr_nolight; // Desativa colisão
-    image_alpha = 0.3; // Fica transparente
+    mask_index = spr_nolight;
+    image_alpha = 0.3;
 }
 else
 {
-    mask_index = spr_block_light; // Ativa colisão (use sua sprite aqui)
+    mask_index = spr_block_light; 
     image_alpha = 1.0;
 	
 }

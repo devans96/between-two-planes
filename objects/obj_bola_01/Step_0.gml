@@ -1,11 +1,8 @@
 /// @description Inserir descrição aqui
 // Você pode escrever seu código neste editor
 
-/// @description Inserir descrição aqui
-// Você pode escrever seu código neste editor
-
 // Movimento da bola
-y += 4; // velocidade da bola (ajuste se quiser)
+y += 4; // velocidade da bola
 
 //Se sair da tela, destrói
 if (y > room_height + 50)

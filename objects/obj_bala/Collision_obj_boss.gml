@@ -9,7 +9,7 @@ if (!other.morrendo)
     if (other.vida <= 0)
     {
         other.morrendo = true;
-        other.timer = 0; // reinicia timer do boss para animação de morte
+        other.timer = 0;
 		audio_play_sound(snd_dead_boss,100,0);
 
     }
